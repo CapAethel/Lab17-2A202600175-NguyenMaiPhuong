@@ -1,0 +1,24 @@
+[
+  {
+    "timestamp": "2026-04-24T12:18:51.809101",
+    "content": "Situation: User asked: Previously I tried a keto diet but it was too restrictive.\nAction: Agent responded about: experience topic\nOutcome: Response: I understand! A keto diet can indeed be quite restrictive for many people. Since you prefer low-carb meals, we can explore options that are more flexible and balanced, allowing for a variety of foods ",
+    "role": "system",
+    "situation": "User asked: Previously I tried a keto diet but it was too restrictive.",
+    "action": "Agent responded about: experience topic",
+    "outcome": "Response: I understand! A keto diet can indeed be quite restrictive for many people. Since you prefer low-carb meals, we can explore options that are more flexible and balanced, allowing for a variety of foods ",
+    "tags": [
+      "experience"
+    ]
+  },
+  {
+    "timestamp": "2026-04-24T12:19:15.030988",
+    "content": "Situation: User asked: What diet should I avoid based on my past experience?\nAction: Agent responded about: experience topic\nOutcome: Response: Based on your past experience with the keto diet being too restrictive for you, it might be best to avoid highly restrictive diets that limit your food choices significantly. Instead, focusing on a mo",
+    "role": "system",
+    "situation": "User asked: What diet should I avoid based on my past experience?",
+    "action": "Agent responded about: experience topic",
+    "outcome": "Response: Based on your past experience with the keto diet being too restrictive for you, it might be best to avoid highly restrictive diets that limit your food choices significantly. Instead, focusing on a mo",
+    "tags": [
+      "experience"
+    ]
+  }
+]

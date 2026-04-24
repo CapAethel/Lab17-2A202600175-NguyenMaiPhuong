@@ -1,0 +1,13 @@
+[
+  {
+    "timestamp": "2026-04-24T12:15:06.921543",
+    "content": "Situation: User asked: Last time I went to Bali, the hotel service was excellent.\nAction: Agent responded about: experience topic\nOutcome: Response: That's great to hear! Bali is known for its warm hospitality and beautiful scenery. Do you have any favorite activities or spots from your trip that stood out to you? If you're thinking about returnin",
+    "role": "system",
+    "situation": "User asked: Last time I went to Bali, the hotel service was excellent.",
+    "action": "Agent responded about: experience topic",
+    "outcome": "Response: That's great to hear! Bali is known for its warm hospitality and beautiful scenery. Do you have any favorite activities or spots from your trip that stood out to you? If you're thinking about returnin",
+    "tags": [
+      "experience"
+    ]
+  }
+]

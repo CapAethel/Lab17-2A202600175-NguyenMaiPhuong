@@ -1,0 +1,3132 @@
+{
+  "summary": {
+    "total_conversations": 10,
+    "avg_memory_relevance": 0.9433333333333334,
+    "avg_no_memory_relevance": 0.9326388888888889,
+    "avg_context_utilization": 0.69175,
+    "total_memory_tokens": 33718,
+    "total_no_memory_tokens": 76087,
+    "token_savings": 42369,
+    "avg_hit_rates": {
+      "buffer": 0.7825,
+      "longterm": 0.0,
+      "episodic": 0.1,
+      "semantic": 0.7466666666666667,
+      "overall": 0.63125
+    }
+  },
+  "results": [
+    {
+      "conversation_id": "conv_01_preferences",
+      "conversation_name": "User Preferences Recall",
+      "description": "Tests long-term memory for user preferences",
+      "turn_metrics": [
+        {
+          "turn": 1,
+          "query": "My name is Phuong and I prefer Python over JavaScript.",
+          "expected_recall": null,
+          "memory_response": "Nice to meet you, Phuong! Since you prefer Python over JavaScript, are you currently working on any Python projects or looking to learn something new in Python?",
+          "no_memory_response": "Hi Phuong! It's great to meet you. Python is a fantastic language with a clean syntax and a wide range of applications, from web development to data analysis and machine learning. If you have any questions about Python or need help with a project, feel free to ask!",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 0.0,
+          "token_efficiency": {
+            "memory_tokens": 155,
+            "no_memory_tokens": 86,
+            "token_difference": 69,
+            "efficiency_ratio": 0.5548387096774193,
+            "memory_prompt_tokens": 122,
+            "memory_completion_tokens": 33,
+            "no_memory_prompt_tokens": 31,
+            "no_memory_completion_tokens": 55
+          },
+          "memory_time": 3.3948512077331543,
+          "no_memory_time": 2.0616042613983154,
+          "route_info": {
+            "intent": "preference",
+            "sources_used": [],
+            "entries_retrieved": 0
+          }
+        },
+        {
+          "turn": 2,
+          "query": "I also like dark mode in all my applications.",
+          "expected_recall": null,
+          "memory_response": "Got it, Phuong! Dark mode is great for reducing eye strain, especially during long coding sessions. Do you have any favorite applications or tools that you use in dark mode while working on your Python projects?",
+          "no_memory_response": "Dark mode is definitely a popular choice for many users! It can reduce eye strain, especially in low-light environments, and it's often easier on the eyes for prolonged use. Many applications and IDEs, including those for Python development, offer dark mode options. If you're using an IDE like PyCha",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 0.7,
+          "token_efficiency": {
+            "memory_tokens": 225,
+            "no_memory_tokens": 192,
+            "token_difference": 33,
+            "efficiency_ratio": 0.8533333333333334,
+            "memory_prompt_tokens": 183,
+            "memory_completion_tokens": 42,
+            "no_memory_prompt_tokens": 104,
+            "no_memory_completion_tokens": 88
+          },
+          "memory_time": 1.9213871955871582,
+          "no_memory_time": 1.7897579669952393,
+          "route_info": {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 2
+          }
+        },
+        {
+          "turn": 3,
+          "query": "What programming language do I prefer?",
+          "expected_recall": "Python",
+          "memory_response": "You prefer Python over JavaScript.",
+          "no_memory_response": "You mentioned that you prefer Python over JavaScript. If you have any specific projects or topics in Python that you'd like to discuss or explore, feel free to share!",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 0.7,
+          "token_efficiency": {
+            "memory_tokens": 249,
+            "no_memory_tokens": 240,
+            "token_difference": 9,
+            "efficiency_ratio": 0.963855421686747,
+            "memory_prompt_tokens": 242,
+            "memory_completion_tokens": 7,
+            "no_memory_prompt_tokens": 207,
+            "no_memory_completion_tokens": 33
+          },
+          "memory_time": 1.2910101413726807,
+          "no_memory_time": 0.956066370010376,
+          "route_info": {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 4
+          }
+        },
+        {
+          "turn": 4,
+          "query": "What's my name and what UI preference do I have?",
+          "expected_recall": "Phuong, dark mode",
+          "memory_response": "Your name is Phuong, and you prefer dark mode in all your applications.",
+          "no_memory_response": "I'm sorry, but I don't have access to personal information such as your name. However, you mentioned that you prefer dark mode in your applications. If there's anything else you'd like to share or ask, feel free!",
+          "relevance": 1.0,
+          "no_memory_relevance": 0.5,
+          "context_util": 0.7,
+          "token_efficiency": {
+            "memory_tokens": 268,
+            "no_memory_tokens": 226,
+            "token_difference": 42,
+            "efficiency_ratio": 0.8432835820895522,
+            "memory_prompt_tokens": 252,
+            "memory_completion_tokens": 16,
+            "no_memory_prompt_tokens": 183,
+            "no_memory_completion_tokens": 43
+          },
+          "memory_time": 1.2754724025726318,
+          "no_memory_time": 1.5180320739746094,
+          "route_info": {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          }
+        }
+      ],
+      "aggregated": {
+        "avg_relevance": 1.0,
+        "avg_context_utilization": 0.5249999999999999,
+        "total_memory_tokens": 897,
+        "total_no_memory_tokens": 744,
+        "token_savings": -153,
+        "turns_evaluated": 4
+      },
+      "memory_stats": {
+        "buffer": {
+          "type": "conversation_buffer",
+          "current_size": 8,
+          "max_size": 20,
+          "hit_count": 3,
+          "miss_count": 1,
+          "hit_rate": 0.75
+        },
+        "longterm": {
+          "type": "redis_longterm",
+          "using_fallback": true,
+          "entry_count": 8,
+          "hit_count": 0,
+          "miss_count": 4,
+          "hit_rate": 0.0
+        },
+        "episodic": {
+          "type": "episodic",
+          "episode_count": 0,
+          "log_file": "./data/episodic_logs\\conv_01_preferences.json",
+          "hit_count": 0,
+          "miss_count": 0,
+          "hit_rate": 0.0
+        },
+        "semantic": {
+          "type": "semantic_chroma",
+          "entry_count": 8,
+          "total_collection_size": 8,
+          "hit_count": 0,
+          "miss_count": 0,
+          "hit_rate": 0.0
+        },
+        "route_log": [
+          {
+            "intent": "preference",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 2
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          }
+        ]
+      },
+      "hit_rates": {
+        "buffer": 0.75,
+        "longterm": 0.0,
+        "episodic": 0.0,
+        "semantic": 0.0,
+        "overall": 0.375
+      }
+    },
+    {
+      "conversation_id": "conv_02_factual",
+      "conversation_name": "Factual Context Continuity",
+      "description": "Tests semantic memory for maintaining factual context",
+      "turn_metrics": [
+        {
+          "turn": 1,
+          "query": "Tell me about LangGraph and its key concepts.",
+          "expected_recall": null,
+          "memory_response": "LangGraph is a framework designed to facilitate the integration of large language models (LLMs) with knowledge graphs. It focuses on improving the way LLMs can access, reason, and interact with structured information from knowledge graphs, thereby enhancing their performance in tasks that require un",
+          "no_memory_response": "LangGraph is a framework designed to facilitate the integration of language models with various data sources and tools, enabling more advanced and context-aware applications of natural language processing (NLP). It is particularly focused on enhancing the ability of language models to interact with ",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 0.0,
+          "token_efficiency": {
+            "memory_tokens": 439,
+            "no_memory_tokens": 530,
+            "token_difference": -91,
+            "efficiency_ratio": 1.2072892938496582,
+            "memory_prompt_tokens": 119,
+            "memory_completion_tokens": 320,
+            "no_memory_prompt_tokens": 28,
+            "no_memory_completion_tokens": 502
+          },
+          "memory_time": 6.2325475215911865,
+          "no_memory_time": 8.749524593353271,
+          "route_info": {
+            "intent": "factual",
+            "sources_used": [],
+            "entries_retrieved": 0
+          }
+        },
+        {
+          "turn": 2,
+          "query": "How does LangGraph handle state management?",
+          "expected_recall": "LangGraph, state",
+          "memory_response": "LangGraph handles state management by incorporating mechanisms that allow it to maintain context and continuity when interacting with both large language models (LLMs) and knowledge graphs. Here are some key approaches it uses for effective state management:\n\n1. **Contextual Awareness**: LangGraph c",
+          "no_memory_response": "LangGraph manages state through a systematic approach that allows it to maintain context and continuity in interactions, which is crucial for applications that require dynamic engagement with users and structured data. Here are some of the key strategies and mechanisms LangGraph employs for state ma",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 1.0,
+          "token_efficiency": {
+            "memory_tokens": 1131,
+            "no_memory_tokens": 1179,
+            "token_difference": -48,
+            "efficiency_ratio": 1.0424403183023874,
+            "memory_prompt_tokens": 805,
+            "memory_completion_tokens": 326,
+            "no_memory_prompt_tokens": 546,
+            "no_memory_completion_tokens": 633
+          },
+          "memory_time": 7.137712717056274,
+          "no_memory_time": 11.185620307922363,
+          "route_info": {
+            "intent": "factual",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 4
+          }
+        },
+        {
+          "turn": 3,
+          "query": "Can you explain the relationship between nodes and edges in LangGraph?",
+          "expected_recall": "nodes, edges, LangGraph",
+          "memory_response": "In LangGraph, as in traditional knowledge graphs, nodes and edges play crucial roles in representing and understanding structured information. Here’s how they relate to each other:\n\n1. **Nodes**: Nodes represent entities or concepts within the knowledge graph. Each node can be thought of as an indiv",
+          "no_memory_response": "In LangGraph, the concepts of nodes and edges are fundamental to its graph-based structure, which is designed to model relationships between different entities and facilitate complex interactions. Here’s an overview of the relationship between nodes and edges in LangGraph:\n\n### Nodes\n\n- **Definition",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 1.0,
+          "token_efficiency": {
+            "memory_tokens": 1909,
+            "no_memory_tokens": 1940,
+            "token_difference": -31,
+            "efficiency_ratio": 1.0162388685175485,
+            "memory_prompt_tokens": 1498,
+            "memory_completion_tokens": 411,
+            "no_memory_prompt_tokens": 1200,
+            "no_memory_completion_tokens": 740
+          },
+          "memory_time": 8.640883922576904,
+          "no_memory_time": 16.84858989715576,
+          "route_info": {
+            "intent": "factual",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          }
+        },
+        {
+          "turn": 4,
+          "query": "Based on what we discussed, how would I build a simple chatbot with LangGraph?",
+          "expected_recall": "chatbot, LangGraph, state, nodes",
+          "memory_response": "Building a simple chatbot with LangGraph involves integrating large language models (LLMs) with knowledge graphs to enhance the chatbot's ability to understand and respond to user queries. Here’s a step-by-step guide to help you get started:\n\n### 1. Define the Purpose and Scope\n- Determine the speci",
+          "no_memory_response": "Building a simple chatbot with LangGraph involves several key steps, from defining the structure of your graph to implementing the logic that drives the conversation. Here's a step-by-step guide to help you create a basic chatbot:\n\n### Step 1: Define the Purpose and Scope\n\n1. **Identify the Use Case",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 1.0,
+          "token_efficiency": {
+            "memory_tokens": 2497,
+            "no_memory_tokens": 2358,
+            "token_difference": 139,
+            "efficiency_ratio": 0.9443331998398078,
+            "memory_prompt_tokens": 1908,
+            "memory_completion_tokens": 589,
+            "no_memory_prompt_tokens": 1445,
+            "no_memory_completion_tokens": 913
+          },
+          "memory_time": 13.34574580192566,
+          "no_memory_time": 14.151941061019897,
+          "route_info": {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          }
+        }
+      ],
+      "aggregated": {
+        "avg_relevance": 1.0,
+        "avg_context_utilization": 0.75,
+        "total_memory_tokens": 5976,
+        "total_no_memory_tokens": 6007,
+        "token_savings": 31,
+        "turns_evaluated": 4
+      },
+      "memory_stats": {
+        "buffer": {
+          "type": "conversation_buffer",
+          "current_size": 8,
+          "max_size": 20,
+          "hit_count": 3,
+          "miss_count": 1,
+          "hit_rate": 0.75
+        },
+        "longterm": {
+          "type": "redis_longterm",
+          "using_fallback": true,
+          "entry_count": 3,
+          "hit_count": 0,
+          "miss_count": 0,
+          "hit_rate": 0.0
+        },
+        "episodic": {
+          "type": "episodic",
+          "episode_count": 3,
+          "log_file": "./data/episodic_logs\\conv_02_factual.json",
+          "hit_count": 0,
+          "miss_count": 0,
+          "hit_rate": 0.0
+        },
+        "semantic": {
+          "type": "semantic_chroma",
+          "entry_count": 8,
+          "total_collection_size": 16,
+          "hit_count": 3,
+          "miss_count": 1,
+          "hit_rate": 0.75
+        },
+        "route_log": [
+          {
+            "intent": "preference",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 2
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          },
+          {
+            "intent": "factual",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "factual",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "factual",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          }
+        ]
+      },
+      "hit_rates": {
+        "buffer": 0.75,
+        "longterm": 0.0,
+        "episodic": 0.0,
+        "semantic": 0.75,
+        "overall": 0.75
+      }
+    },
+    {
+      "conversation_id": "conv_03_experience",
+      "conversation_name": "Experience-Based Recall",
+      "description": "Tests episodic memory for past experience recall",
+      "turn_metrics": [
+        {
+          "turn": 1,
+          "query": "Last time I tried to deploy a Flask app to AWS, I got a timeout error.",
+          "expected_recall": null,
+          "memory_response": "I'm sorry to hear that you encountered a timeout error while trying to deploy your Flask app to AWS! Timeouts can happen for various reasons, such as network issues, security group settings, or application misconfigurations. \n\nHere are a few things you can check:\n\n1. **Security Groups**: Ensure that",
+          "no_memory_response": "Deploying a Flask app to AWS can sometimes lead to timeout issues due to various reasons. Here are some common causes and troubleshooting steps you can take to resolve the timeout error:\n\n1. **Check Security Group Settings**:\n   - Ensure that the security group associated with your EC2 instance allo",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 0.0,
+          "token_efficiency": {
+            "memory_tokens": 423,
+            "no_memory_tokens": 672,
+            "token_difference": -249,
+            "efficiency_ratio": 1.5886524822695036,
+            "memory_prompt_tokens": 127,
+            "memory_completion_tokens": 296,
+            "no_memory_prompt_tokens": 36,
+            "no_memory_completion_tokens": 636
+          },
+          "memory_time": 5.740811586380005,
+          "no_memory_time": 10.002268552780151,
+          "route_info": {
+            "intent": "experience",
+            "sources_used": [],
+            "entries_retrieved": 0
+          }
+        },
+        {
+          "turn": 2,
+          "query": "The solution was to increase the Lambda timeout to 30 seconds.",
+          "expected_recall": null,
+          "memory_response": "I'm glad to hear that increasing the Lambda timeout to 30 seconds resolved your issue! AWS Lambda functions have a default timeout of 3 seconds, which can often be too short for certain operations, especially when deploying applications like Flask that may require more time to process requests.\n\nIf ",
+          "no_memory_response": "Great to hear that you resolved the timeout issue by increasing the Lambda timeout! AWS Lambda has a default timeout of 3 seconds, which can be insufficient for certain tasks, especially if your Flask app involves longer processing times or external API calls.\n\nFor others who might encounter similar",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 1.0,
+          "token_efficiency": {
+            "memory_tokens": 854,
+            "no_memory_tokens": 1104,
+            "token_difference": -250,
+            "efficiency_ratio": 1.2927400468384076,
+            "memory_prompt_tokens": 778,
+            "memory_completion_tokens": 76,
+            "no_memory_prompt_tokens": 693,
+            "no_memory_completion_tokens": 411
+          },
+          "memory_time": 2.3018860816955566,
+          "no_memory_time": 7.0930469036102295,
+          "route_info": {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 4
+          }
+        },
+        {
+          "turn": 3,
+          "query": "Now I'm deploying another app. What happened last time I deployed to AWS?",
+          "expected_recall": "timeout, Flask, AWS",
+          "memory_response": "Last time you deployed a Flask app to AWS, you encountered a timeout error. You resolved it by increasing the Lambda timeout to 30 seconds, which allowed your application to function properly. If you need any advice or assistance with your new deployment, feel free to let me know!",
+          "no_memory_response": "When you last deployed to AWS, you encountered a timeout error with your Flask application. The resolution involved increasing the timeout setting for your AWS Lambda function to 30 seconds, which allowed your application to complete its processing without being terminated prematurely.\n\nHere are som",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 1.0,
+          "token_efficiency": {
+            "memory_tokens": 693,
+            "no_memory_tokens": 1406,
+            "token_difference": -713,
+            "efficiency_ratio": 2.028860028860029,
+            "memory_prompt_tokens": 637,
+            "memory_completion_tokens": 56,
+            "no_memory_prompt_tokens": 1127,
+            "no_memory_completion_tokens": 279
+          },
+          "memory_time": 3.3578178882598877,
+          "no_memory_time": 4.450886964797974,
+          "route_info": {
+            "intent": "experience",
+            "sources_used": [
+              "buffer",
+              "episodic"
+            ],
+            "entries_retrieved": 5
+          }
+        },
+        {
+          "turn": 4,
+          "query": "What was the solution to that deployment issue?",
+          "expected_recall": "Lambda timeout, 30 seconds",
+          "memory_response": "The solution to your deployment issue was to increase the Lambda timeout to 30 seconds. This adjustment allowed your Flask app to process requests without timing out. If you have any new challenges with your current deployment, just let me know, and I’d be happy to help!",
+          "no_memory_response": "The solution to the deployment issue you faced with your Flask application on AWS was to **increase the Lambda timeout to 30 seconds**. This adjustment allowed your Lambda function sufficient time to complete its execution without being interrupted due to the timeout error. \n\nIf you encounter any si",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 1.0,
+          "token_efficiency": {
+            "memory_tokens": 765,
+            "no_memory_tokens": 867,
+            "token_difference": -102,
+            "efficiency_ratio": 1.1333333333333333,
+            "memory_prompt_tokens": 711,
+            "memory_completion_tokens": 54,
+            "no_memory_prompt_tokens": 761,
+            "no_memory_completion_tokens": 106
+          },
+          "memory_time": 2.127504825592041,
+          "no_memory_time": 1.5960750579833984,
+          "route_info": {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          }
+        }
+      ],
+      "aggregated": {
+        "avg_relevance": 1.0,
+        "avg_context_utilization": 0.75,
+        "total_memory_tokens": 2735,
+        "total_no_memory_tokens": 4049,
+        "token_savings": 1314,
+        "turns_evaluated": 4
+      },
+      "memory_stats": {
+        "buffer": {
+          "type": "conversation_buffer",
+          "current_size": 8,
+          "max_size": 20,
+          "hit_count": 3,
+          "miss_count": 1,
+          "hit_rate": 0.75
+        },
+        "longterm": {
+          "type": "redis_longterm",
+          "using_fallback": true,
+          "entry_count": 3,
+          "hit_count": 0,
+          "miss_count": 0,
+          "hit_rate": 0.0
+        },
+        "episodic": {
+          "type": "episodic",
+          "episode_count": 2,
+          "log_file": "./data/episodic_logs\\conv_03_experience.json",
+          "hit_count": 1,
+          "miss_count": 1,
+          "hit_rate": 0.5
+        },
+        "semantic": {
+          "type": "semantic_chroma",
+          "entry_count": 8,
+          "total_collection_size": 24,
+          "hit_count": 2,
+          "miss_count": 0,
+          "hit_rate": 1.0
+        },
+        "route_log": [
+          {
+            "intent": "preference",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 2
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          },
+          {
+            "intent": "factual",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "factual",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "factual",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "experience",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "experience",
+            "sources_used": [
+              "buffer",
+              "episodic"
+            ],
+            "entries_retrieved": 5
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          }
+        ]
+      },
+      "hit_rates": {
+        "buffer": 0.75,
+        "longterm": 0.0,
+        "episodic": 0.5,
+        "semantic": 1.0,
+        "overall": 0.75
+      }
+    },
+    {
+      "conversation_id": "conv_04_shopping",
+      "conversation_name": "Shopping Assistant - Mixed Memory",
+      "description": "Tests multiple memory types in a shopping context",
+      "turn_metrics": [
+        {
+          "turn": 1,
+          "query": "I prefer organic food and I'm vegetarian.",
+          "expected_recall": null,
+          "memory_response": "Thanks for sharing that! Since you prefer organic food and follow a vegetarian diet, I can help you find recipes or meal ideas that align with your preferences. Are you looking for anything specific, like a particular cuisine or type of dish?",
+          "no_memory_response": "That's great! Choosing organic food and following a vegetarian diet can have many benefits for your health, the environment, and animal welfare. If you have any specific questions or need tips on meal ideas, recipes, or nutrition, feel free to ask!",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 0.0,
+          "token_efficiency": {
+            "memory_tokens": 164,
+            "no_memory_tokens": 75,
+            "token_difference": 89,
+            "efficiency_ratio": 0.4573170731707317,
+            "memory_prompt_tokens": 117,
+            "memory_completion_tokens": 47,
+            "no_memory_prompt_tokens": 26,
+            "no_memory_completion_tokens": 49
+          },
+          "memory_time": 1.5849673748016357,
+          "no_memory_time": 1.444054365158081,
+          "route_info": {
+            "intent": "preference",
+            "sources_used": [],
+            "entries_retrieved": 0
+          }
+        },
+        {
+          "turn": 2,
+          "query": "Last time I bought tofu from store A, it was not fresh.",
+          "expected_recall": null,
+          "memory_response": "I'm sorry to hear that the tofu from store A wasn't fresh! Since you prefer organic food, you might want to try looking for a different store that specializes in organic or fresh produce. Have you considered checking out local farmers' markets or health food stores? They often have fresher options. ",
+          "no_memory_response": "I'm sorry to hear that! Freshness is crucial when it comes to tofu. Here are a few tips to help you find fresher tofu next time:\n\n1. **Check Expiration Dates**: Always check the expiration or \"best by\" date on the packaging. \n\n2. **Inspect Packaging**: Look for any signs of leakage, bulging, or dama",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 0.7,
+          "token_efficiency": {
+            "memory_tokens": 282,
+            "no_memory_tokens": 335,
+            "token_difference": -53,
+            "efficiency_ratio": 1.1879432624113475,
+            "memory_prompt_tokens": 196,
+            "memory_completion_tokens": 86,
+            "no_memory_prompt_tokens": 97,
+            "no_memory_completion_tokens": 238
+          },
+          "memory_time": 2.6050565242767334,
+          "no_memory_time": 4.283267021179199,
+          "route_info": {
+            "intent": "experience",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 2
+          }
+        },
+        {
+          "turn": 3,
+          "query": "I need to buy groceries. What should I keep in mind about my diet?",
+          "expected_recall": "organic, vegetarian",
+          "memory_response": "When grocery shopping with your vegetarian and organic preferences in mind, here are a few tips to consider:\n\n1. **Fresh Produce**: Focus on a variety of fresh fruits and vegetables. Try to buy seasonal produce for better flavor and nutrition.\n\n2. **Whole Grains**: Look for whole grains like quinoa,",
+          "no_memory_response": "When grocery shopping with a vegetarian and organic diet in mind, here are some key points to consider:\n\n1. **Whole Foods Focus**: Prioritize whole foods such as fruits, vegetables, whole grains, legumes, nuts, and seeds. These provide essential nutrients and are often available in organic options.\n",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 1.0,
+          "token_efficiency": {
+            "memory_tokens": 750,
+            "no_memory_tokens": 799,
+            "token_difference": -49,
+            "efficiency_ratio": 1.0653333333333332,
+            "memory_prompt_tokens": 464,
+            "memory_completion_tokens": 286,
+            "no_memory_prompt_tokens": 359,
+            "no_memory_completion_tokens": 440
+          },
+          "memory_time": 6.165661334991455,
+          "no_memory_time": 6.207705974578857,
+          "route_info": {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 7
+          }
+        },
+        {
+          "turn": 4,
+          "query": "Should I buy tofu from store A?",
+          "expected_recall": "store A, tofu, not fresh",
+          "memory_response": "Given your previous experience with tofu from store A being not fresh, it might be wise to look for alternatives. If you're still considering it, you could check for reviews or ratings to see if they've improved their quality. Otherwise, I recommend exploring local farmers' markets or health food st",
+          "no_memory_response": "If you had a negative experience with the freshness of tofu from store A in the past, it might be wise to consider a few factors before deciding whether to buy it there again:\n\n1. **Check Current Stock**: If you decide to go to store A, inspect the tofu packaging closely. Look for expiration dates, ",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 1.0,
+          "token_efficiency": {
+            "memory_tokens": 819,
+            "no_memory_tokens": 1014,
+            "token_difference": -195,
+            "efficiency_ratio": 1.2380952380952381,
+            "memory_prompt_tokens": 730,
+            "memory_completion_tokens": 89,
+            "no_memory_prompt_tokens": 750,
+            "no_memory_completion_tokens": 264
+          },
+          "memory_time": 2.5206029415130615,
+          "no_memory_time": 6.305585145950317,
+          "route_info": {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          }
+        },
+        {
+          "turn": 5,
+          "query": "What are good protein sources for someone like me?",
+          "expected_recall": "vegetarian, protein",
+          "memory_response": "As a vegetarian who prefers organic foods, there are plenty of great protein sources you can include in your diet. Here are some excellent options:\n\n1. **Legumes**: Beans, lentils, and chickpeas are rich in protein and fiber. They can be used in salads, soups, or made into spreads like hummus.\n\n2. *",
+          "no_memory_response": "As someone following a vegetarian diet, there are plenty of great protein sources to consider. Here are some options:\n\n1. **Legumes**:\n   - **Beans**: Black beans, kidney beans, pinto beans, and navy beans are excellent sources of protein and fiber.\n   - **Lentils**: High in protein and versatile, l",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 0.7,
+          "token_efficiency": {
+            "memory_tokens": 992,
+            "no_memory_tokens": 1318,
+            "token_difference": -326,
+            "efficiency_ratio": 1.3286290322580645,
+            "memory_prompt_tokens": 637,
+            "memory_completion_tokens": 355,
+            "no_memory_prompt_tokens": 772,
+            "no_memory_completion_tokens": 546
+          },
+          "memory_time": 7.08504843711853,
+          "no_memory_time": 17.566763162612915,
+          "route_info": {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          }
+        }
+      ],
+      "aggregated": {
+        "avg_relevance": 1.0,
+        "avg_context_utilization": 0.6799999999999999,
+        "total_memory_tokens": 3007,
+        "total_no_memory_tokens": 3541,
+        "token_savings": 534,
+        "turns_evaluated": 5
+      },
+      "memory_stats": {
+        "buffer": {
+          "type": "conversation_buffer",
+          "current_size": 10,
+          "max_size": 20,
+          "hit_count": 4,
+          "miss_count": 1,
+          "hit_rate": 0.8
+        },
+        "longterm": {
+          "type": "redis_longterm",
+          "using_fallback": true,
+          "entry_count": 7,
+          "hit_count": 0,
+          "miss_count": 2,
+          "hit_rate": 0.0
+        },
+        "episodic": {
+          "type": "episodic",
+          "episode_count": 1,
+          "log_file": "./data/episodic_logs\\conv_04_shopping.json",
+          "hit_count": 0,
+          "miss_count": 1,
+          "hit_rate": 0.0
+        },
+        "semantic": {
+          "type": "semantic_chroma",
+          "entry_count": 10,
+          "total_collection_size": 34,
+          "hit_count": 2,
+          "miss_count": 0,
+          "hit_rate": 1.0
+        },
+        "route_log": [
+          {
+            "intent": "preference",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 2
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          },
+          {
+            "intent": "factual",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "factual",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "factual",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "experience",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "experience",
+            "sources_used": [
+              "buffer",
+              "episodic"
+            ],
+            "entries_retrieved": 5
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "preference",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "experience",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 2
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 7
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          }
+        ]
+      },
+      "hit_rates": {
+        "buffer": 0.8,
+        "longterm": 0.0,
+        "episodic": 0.0,
+        "semantic": 1.0,
+        "overall": 0.6
+      }
+    },
+    {
+      "conversation_id": "conv_05_technical",
+      "conversation_name": "Technical Deep Dive",
+      "description": "Tests semantic memory with technical content",
+      "turn_metrics": [
+        {
+          "turn": 1,
+          "query": "Explain how Redis handles data persistence with RDB and AOF.",
+          "expected_recall": null,
+          "memory_response": "Redis offers two primary methods for data persistence: RDB (Redis Database Backup) and AOF (Append-Only File). Each method has its own characteristics and use cases.\n\n### RDB (Redis Database Backup)\n\n- **Snapshot-Based**: RDB persistence creates snapshots of your dataset at specified intervals. This",
+          "no_memory_response": "Redis offers two primary mechanisms for data persistence: RDB (Redis Database Backup) and AOF (Append Only File). These mechanisms allow Redis to save its in-memory data to disk, ensuring that data is not lost in case of a crash or a restart. Here’s how each mechanism works:\n\n### RDB (Redis Database",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 0.0,
+          "token_efficiency": {
+            "memory_tokens": 673,
+            "no_memory_tokens": 762,
+            "token_difference": -89,
+            "efficiency_ratio": 1.1322436849925706,
+            "memory_prompt_tokens": 122,
+            "memory_completion_tokens": 551,
+            "no_memory_prompt_tokens": 31,
+            "no_memory_completion_tokens": 731
+          },
+          "memory_time": 15.732882499694824,
+          "no_memory_time": 11.9671790599823,
+          "route_info": {
+            "intent": "factual",
+            "sources_used": [],
+            "entries_retrieved": 0
+          }
+        },
+        {
+          "turn": 2,
+          "query": "What are the trade-offs between RDB and AOF?",
+          "expected_recall": "RDB, AOF, Redis",
+          "memory_response": "The trade-offs between RDB (Redis Database Backup) and AOF (Append-Only File) in Redis revolve around performance, durability, and storage efficiency. Here’s a breakdown of the key trade-offs:\n\n### RDB (Redis Database Backup)\n\n**Pros:**\n1. **Performance**: RDB is typically faster for read-heavy work",
+          "no_memory_response": "When considering Redis persistence mechanisms, it's important to understand the trade-offs between RDB (Redis Database Backup) and AOF (Append Only File). Both methods serve the purpose of saving data to disk, but they have distinct characteristics that can affect performance, durability, and recove",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 1.0,
+          "token_efficiency": {
+            "memory_tokens": 1838,
+            "no_memory_tokens": 1612,
+            "token_difference": 226,
+            "efficiency_ratio": 0.8770402611534276,
+            "memory_prompt_tokens": 1277,
+            "memory_completion_tokens": 561,
+            "no_memory_prompt_tokens": 782,
+            "no_memory_completion_tokens": 830
+          },
+          "memory_time": 6.274080514907837,
+          "no_memory_time": 14.24186372756958,
+          "route_info": {
+            "intent": "factual",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 4
+          }
+        },
+        {
+          "turn": 3,
+          "query": "I prefer AOF for my use case because I need durability.",
+          "expected_recall": null,
+          "memory_response": "It's great to hear that you've chosen AOF for your use case, especially since durability is a key requirement for many applications. AOF's ability to log every write operation means you can minimize the risk of data loss, which is crucial for maintaining data integrity.\n\nIf you haven't already, cons",
+          "no_memory_response": "Great choice! Using AOF (Append Only File) in Redis is an excellent way to ensure durability, especially if your application cannot tolerate data loss. Here are some key points and best practices to consider when using AOF for data persistence in Redis:\n\n### Key Points about AOF\n\n1. **Durability Opt",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 0.7,
+          "token_efficiency": {
+            "memory_tokens": 1415,
+            "no_memory_tokens": 2416,
+            "token_difference": -1001,
+            "efficiency_ratio": 1.7074204946996467,
+            "memory_prompt_tokens": 1287,
+            "memory_completion_tokens": 128,
+            "no_memory_prompt_tokens": 1633,
+            "no_memory_completion_tokens": 783
+          },
+          "memory_time": 2.5455007553100586,
+          "no_memory_time": 14.997181177139282,
+          "route_info": {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 4
+          }
+        },
+        {
+          "turn": 4,
+          "query": "Given my preference, what Redis configuration would you recommend?",
+          "expected_recall": "AOF, durability, preference",
+          "memory_response": "Since you prefer AOF (Append-Only File) for its durability, here are some recommended Redis configurations to optimize for your use case:\n\n### Recommended AOF Configuration\n\n1. **AOF Rewrite Configuration**:\n   - Enable automatic AOF rewriting to prevent the file from growing too large. You can set ",
+          "no_memory_response": "Based on your preference for durability through the Append Only File (AOF) mechanism, here's a recommended Redis configuration that balances durability, performance, and manageability. You can adjust these settings in your `redis.conf` file:\n\n### Recommended Redis Configuration for AOF\n\n```plaintext",
+          "relevance": 0.6666666666666666,
+          "no_memory_relevance": 1.0,
+          "context_util": 0.7,
+          "token_efficiency": {
+            "memory_tokens": 1886,
+            "no_memory_tokens": 2527,
+            "token_difference": -641,
+            "efficiency_ratio": 1.3398727465535525,
+            "memory_prompt_tokens": 1418,
+            "memory_completion_tokens": 468,
+            "no_memory_prompt_tokens": 1683,
+            "no_memory_completion_tokens": 844
+          },
+          "memory_time": 6.28861665725708,
+          "no_memory_time": 12.600891590118408,
+          "route_info": {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          }
+        }
+      ],
+      "aggregated": {
+        "avg_relevance": 0.9166666666666666,
+        "avg_context_utilization": 0.6,
+        "total_memory_tokens": 5812,
+        "total_no_memory_tokens": 7317,
+        "token_savings": 1505,
+        "turns_evaluated": 4
+      },
+      "memory_stats": {
+        "buffer": {
+          "type": "conversation_buffer",
+          "current_size": 8,
+          "max_size": 20,
+          "hit_count": 3,
+          "miss_count": 1,
+          "hit_rate": 0.75
+        },
+        "longterm": {
+          "type": "redis_longterm",
+          "using_fallback": true,
+          "entry_count": 5,
+          "hit_count": 0,
+          "miss_count": 2,
+          "hit_rate": 0.0
+        },
+        "episodic": {
+          "type": "episodic",
+          "episode_count": 2,
+          "log_file": "./data/episodic_logs\\conv_05_technical.json",
+          "hit_count": 0,
+          "miss_count": 0,
+          "hit_rate": 0.0
+        },
+        "semantic": {
+          "type": "semantic_chroma",
+          "entry_count": 8,
+          "total_collection_size": 42,
+          "hit_count": 1,
+          "miss_count": 1,
+          "hit_rate": 0.5
+        },
+        "route_log": [
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 2
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          },
+          {
+            "intent": "factual",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "factual",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "factual",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "experience",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "experience",
+            "sources_used": [
+              "buffer",
+              "episodic"
+            ],
+            "entries_retrieved": 5
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "preference",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "experience",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 2
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 7
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          },
+          {
+            "intent": "factual",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "factual",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          }
+        ]
+      },
+      "hit_rates": {
+        "buffer": 0.75,
+        "longterm": 0.0,
+        "episodic": 0.0,
+        "semantic": 0.5,
+        "overall": 0.5
+      }
+    },
+    {
+      "conversation_id": "conv_06_travel",
+      "conversation_name": "Travel Planning - Preference + Experience",
+      "description": "Tests preference and experience recall in travel context",
+      "turn_metrics": [
+        {
+          "turn": 1,
+          "query": "I love beach destinations and I hate cold weather.",
+          "expected_recall": null,
+          "memory_response": "It sounds like beach destinations are perfect for you! Given your love for warm weather, have you considered places like the Maldives, Hawaii, or the Caribbean for your next getaway? They all offer stunning beaches and plenty of sunshine. If you need recommendations for activities or specific locati",
+          "no_memory_response": "That's great! There are many beautiful beach destinations that offer warm weather year-round. Here are some fantastic options you might consider:\n\n1. **Maui, Hawaii** - Known for its stunning beaches, lush landscapes, and warm tropical climate, Maui is perfect for sunbathing, snorkeling, and explori",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 0.0,
+          "token_efficiency": {
+            "memory_tokens": 179,
+            "no_memory_tokens": 414,
+            "token_difference": -235,
+            "efficiency_ratio": 2.3128491620111733,
+            "memory_prompt_tokens": 119,
+            "memory_completion_tokens": 60,
+            "no_memory_prompt_tokens": 28,
+            "no_memory_completion_tokens": 386
+          },
+          "memory_time": 1.6285433769226074,
+          "no_memory_time": 5.166081666946411,
+          "route_info": {
+            "intent": "preference",
+            "sources_used": [],
+            "entries_retrieved": 0
+          }
+        },
+        {
+          "turn": 2,
+          "query": "Last time I went to Bali, the hotel service was excellent.",
+          "expected_recall": null,
+          "memory_response": "That's great to hear! Bali is known for its warm hospitality and beautiful scenery. Do you have any favorite activities or spots from your trip that stood out to you? If you're thinking about returning or exploring other similar beach destinations, I can help with recommendations!",
+          "no_memory_response": "That’s wonderful to hear! Bali is known for its exceptional hospitality, and many hotels and resorts go above and beyond to provide a memorable experience. If you enjoyed the hotel service in Bali, here are a few more tips for your next visit or for similar destinations:\n\n1. **Consider Luxury Resort",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 0.7,
+          "token_efficiency": {
+            "memory_tokens": 261,
+            "no_memory_tokens": 792,
+            "token_difference": -531,
+            "efficiency_ratio": 3.0344827586206895,
+            "memory_prompt_tokens": 210,
+            "memory_completion_tokens": 51,
+            "no_memory_prompt_tokens": 435,
+            "no_memory_completion_tokens": 357
+          },
+          "memory_time": 1.7150919437408447,
+          "no_memory_time": 6.614689111709595,
+          "route_info": {
+            "intent": "experience",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 2
+          }
+        },
+        {
+          "turn": 3,
+          "query": "I'm planning a vacation. What kind of destination should I look for?",
+          "expected_recall": "beach, hate cold",
+          "memory_response": "Since you love beach destinations and prefer warm weather, I recommend looking for places with beautiful coastlines and plenty of sunshine. Some great options to consider are:\n\n1. **Bali, Indonesia** - Known for its stunning beaches, vibrant culture, and excellent hospitality.\n2. **Maldives** - Perf",
+          "no_memory_response": "When planning a vacation, the type of destination you choose can greatly affect your experience. Here are some factors to consider, along with destination suggestions based on different preferences:\n\n### 1. **Type of Experience:**\n   - **Relaxation**: If you're looking to unwind, consider beach reso",
+          "relevance": 0.5,
+          "no_memory_relevance": 0.5,
+          "context_util": 1.0,
+          "token_efficiency": {
+            "memory_tokens": 606,
+            "no_memory_tokens": 1474,
+            "token_difference": -868,
+            "efficiency_ratio": 2.432343234323432,
+            "memory_prompt_tokens": 421,
+            "memory_completion_tokens": 185,
+            "no_memory_prompt_tokens": 814,
+            "no_memory_completion_tokens": 660
+          },
+          "memory_time": 4.208836078643799,
+          "no_memory_time": 21.36483883857727,
+          "route_info": {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 7
+          }
+        },
+        {
+          "turn": 4,
+          "query": "What was my experience in Bali like?",
+          "expected_recall": "Bali, hotel, excellent",
+          "memory_response": "From what you shared, your experience in Bali was quite positive, especially regarding the excellent hotel service. Bali is renowned for its warm hospitality and beautiful surroundings, so it sounds like you had a wonderful time. Were there any specific activities or places that you particularly enj",
+          "no_memory_response": "While I don’t have access to your specific memories, I can help you reflect on what your experience in Bali might have been like based on common elements that travelers often enjoy. Here are some highlights that many people experience during their time in Bali:\n\n### 1. **Stunning Natural Scenery:**\n",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 0.7,
+          "token_efficiency": {
+            "memory_tokens": 529,
+            "no_memory_tokens": 1726,
+            "token_difference": -1197,
+            "efficiency_ratio": 3.2627599243856333,
+            "memory_prompt_tokens": 473,
+            "memory_completion_tokens": 56,
+            "no_memory_prompt_tokens": 1086,
+            "no_memory_completion_tokens": 640
+          },
+          "memory_time": 2.6324028968811035,
+          "no_memory_time": 19.741637229919434,
+          "route_info": {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          }
+        },
+        {
+          "turn": 5,
+          "query": "Should I consider going back to Bali?",
+          "expected_recall": "beach, Bali, excellent service",
+          "memory_response": "Given your positive experience in Bali, especially with the excellent hotel service and the beautiful scenery, it could definitely be worth considering a return trip! Bali offers a mix of relaxation, adventure, and cultural experiences that can make each visit feel unique. If there are specific acti",
+          "no_memory_response": "Deciding whether to return to Bali depends on several factors that can influence your travel experience. Here are some considerations to help you decide:\n\n### Reasons to Consider Going Back to Bali:\n\n1. **Familiarity and Comfort**: If you enjoyed your previous trip, returning to a place you know can",
+          "relevance": 0.3333333333333333,
+          "no_memory_relevance": 0.6666666666666666,
+          "context_util": 1.0,
+          "token_efficiency": {
+            "memory_tokens": 685,
+            "no_memory_tokens": 1972,
+            "token_difference": -1287,
+            "efficiency_ratio": 2.8788321167883213,
+            "memory_prompt_tokens": 594,
+            "memory_completion_tokens": 91,
+            "no_memory_prompt_tokens": 1364,
+            "no_memory_completion_tokens": 608
+          },
+          "memory_time": 3.123589038848877,
+          "no_memory_time": 11.43798303604126,
+          "route_info": {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          }
+        }
+      ],
+      "aggregated": {
+        "avg_relevance": 0.7666666666666667,
+        "avg_context_utilization": 0.6799999999999999,
+        "total_memory_tokens": 2260,
+        "total_no_memory_tokens": 6378,
+        "token_savings": 4118,
+        "turns_evaluated": 5
+      },
+      "memory_stats": {
+        "buffer": {
+          "type": "conversation_buffer",
+          "current_size": 10,
+          "max_size": 20,
+          "hit_count": 4,
+          "miss_count": 1,
+          "hit_rate": 0.8
+        },
+        "longterm": {
+          "type": "redis_longterm",
+          "using_fallback": true,
+          "entry_count": 7,
+          "hit_count": 0,
+          "miss_count": 2,
+          "hit_rate": 0.0
+        },
+        "episodic": {
+          "type": "episodic",
+          "episode_count": 1,
+          "log_file": "./data/episodic_logs\\conv_06_travel.json",
+          "hit_count": 0,
+          "miss_count": 1,
+          "hit_rate": 0.0
+        },
+        "semantic": {
+          "type": "semantic_chroma",
+          "entry_count": 10,
+          "total_collection_size": 52,
+          "hit_count": 2,
+          "miss_count": 0,
+          "hit_rate": 1.0
+        },
+        "route_log": [
+          {
+            "intent": "factual",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "experience",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "experience",
+            "sources_used": [
+              "buffer",
+              "episodic"
+            ],
+            "entries_retrieved": 5
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "preference",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "experience",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 2
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 7
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          },
+          {
+            "intent": "factual",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "factual",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          },
+          {
+            "intent": "preference",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "experience",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 2
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 7
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          }
+        ]
+      },
+      "hit_rates": {
+        "buffer": 0.8,
+        "longterm": 0.0,
+        "episodic": 0.0,
+        "semantic": 1.0,
+        "overall": 0.6
+      }
+    },
+    {
+      "conversation_id": "conv_07_learning",
+      "conversation_name": "Study Session - Progressive Context",
+      "description": "Tests progressive context building over multiple turns",
+      "turn_metrics": [
+        {
+          "turn": 1,
+          "query": "I'm studying machine learning. I already know linear regression.",
+          "expected_recall": null,
+          "memory_response": "That's great to hear that you're studying machine learning and have a foundation in linear regression! It’s a fundamental technique that can help you understand more complex models. Are you looking to explore specific topics next, like classification techniques, neural networks, or perhaps model eva",
+          "no_memory_response": "That's great! Linear regression is a fundamental concept in machine learning and a good starting point. Since you already have a grasp of linear regression, here are some topics you might want to explore next:\n\n1. **Multiple Linear Regression**: Extend your understanding of linear regression to incl",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 0.0,
+          "token_efficiency": {
+            "memory_tokens": 183,
+            "no_memory_tokens": 444,
+            "token_difference": -261,
+            "efficiency_ratio": 2.4262295081967213,
+            "memory_prompt_tokens": 120,
+            "memory_completion_tokens": 63,
+            "no_memory_prompt_tokens": 29,
+            "no_memory_completion_tokens": 415
+          },
+          "memory_time": 2.4630484580993652,
+          "no_memory_time": 9.059781789779663,
+          "route_info": {
+            "intent": "general",
+            "sources_used": [],
+            "entries_retrieved": 0
+          }
+        },
+        {
+          "turn": 2,
+          "query": "Now teach me about logistic regression and how it differs from linear.",
+          "expected_recall": "linear regression",
+          "memory_response": "Logistic regression is a statistical method used for binary classification problems, where the outcome variable is categorical with two possible outcomes (e.g., yes/no, success/failure). Here’s how it differs from linear regression:\n\n### Key Differences:\n\n1. **Type of Output**:\n   - **Linear Regress",
+          "no_memory_response": "Sure! Logistic regression is an important classification algorithm used in machine learning that is closely related to linear regression but is designed for binary outcomes. Here’s an overview of logistic regression and how it differs from linear regression:\n\n### 1. Purpose and Output\n\n- **Linear Re",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 1.0,
+          "token_efficiency": {
+            "memory_tokens": 806,
+            "no_memory_tokens": 1314,
+            "token_difference": -508,
+            "efficiency_ratio": 1.630272952853598,
+            "memory_prompt_tokens": 298,
+            "memory_completion_tokens": 508,
+            "no_memory_prompt_tokens": 465,
+            "no_memory_completion_tokens": 849
+          },
+          "memory_time": 12.937214136123657,
+          "no_memory_time": 8.572956323623657,
+          "route_info": {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 4
+          }
+        },
+        {
+          "turn": 3,
+          "query": "What about decision trees? How do they compare to what we discussed?",
+          "expected_recall": "linear regression, logistic regression",
+          "memory_response": "Decision trees are another popular machine learning technique, often used for both classification and regression tasks. Here’s how they compare to linear regression and logistic regression:\n\n### Key Features of Decision Trees:\n\n1. **Output Type**:\n   - **Decision Trees**: Can be used for both classi",
+          "no_memory_response": "Decision trees are a popular and intuitive machine learning algorithm used for both classification and regression tasks. They differ from linear regression and logistic regression in several key ways. Here’s an overview of decision trees and how they compare to linear and logistic regression:\n\n### 1",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 1.0,
+          "token_efficiency": {
+            "memory_tokens": 1400,
+            "no_memory_tokens": 2145,
+            "token_difference": -745,
+            "efficiency_ratio": 1.5321428571428573,
+            "memory_prompt_tokens": 847,
+            "memory_completion_tokens": 553,
+            "no_memory_prompt_tokens": 1336,
+            "no_memory_completion_tokens": 809
+          },
+          "memory_time": 11.94705080986023,
+          "no_memory_time": 8.247085571289062,
+          "route_info": {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 7
+          }
+        },
+        {
+          "turn": 4,
+          "query": "Summarize all the ML concepts we've covered so far.",
+          "expected_recall": "linear regression, logistic regression, decision trees",
+          "memory_response": "Certainly! Here’s a summary of the machine learning concepts we've covered so far:\n\n### 1. **Linear Regression**:\n- **Purpose**: Used for predicting a continuous outcome based on one or more predictor variables.\n- **Output**: Continuous values (e.g., prices).\n- **Model Structure**: Represented by a ",
+          "no_memory_response": "Certainly! Here’s a summary of the key machine learning concepts we've covered regarding linear regression, logistic regression, and decision trees:\n\n### 1. Linear Regression\n- **Purpose**: Used for predicting continuous outcomes (e.g., prices, temperatures).\n- **Output**: Produces a continuous valu",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 1.0,
+          "token_efficiency": {
+            "memory_tokens": 1874,
+            "no_memory_tokens": 2527,
+            "token_difference": -653,
+            "efficiency_ratio": 1.3484525080042689,
+            "memory_prompt_tokens": 1406,
+            "memory_completion_tokens": 468,
+            "no_memory_prompt_tokens": 1731,
+            "no_memory_completion_tokens": 796
+          },
+          "memory_time": 9.366442441940308,
+          "no_memory_time": 11.584015846252441,
+          "route_info": {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          }
+        }
+      ],
+      "aggregated": {
+        "avg_relevance": 1.0,
+        "avg_context_utilization": 0.75,
+        "total_memory_tokens": 4263,
+        "total_no_memory_tokens": 6430,
+        "token_savings": 2167,
+        "turns_evaluated": 4
+      },
+      "memory_stats": {
+        "buffer": {
+          "type": "conversation_buffer",
+          "current_size": 8,
+          "max_size": 20,
+          "hit_count": 3,
+          "miss_count": 1,
+          "hit_rate": 0.75
+        },
+        "longterm": {
+          "type": "redis_longterm",
+          "using_fallback": true,
+          "entry_count": 5,
+          "hit_count": 0,
+          "miss_count": 0,
+          "hit_rate": 0.0
+        },
+        "episodic": {
+          "type": "episodic",
+          "episode_count": 0,
+          "log_file": "./data/episodic_logs\\conv_07_learning.json",
+          "hit_count": 0,
+          "miss_count": 0,
+          "hit_rate": 0.0
+        },
+        "semantic": {
+          "type": "semantic_chroma",
+          "entry_count": 8,
+          "total_collection_size": 60,
+          "hit_count": 3,
+          "miss_count": 1,
+          "hit_rate": 0.75
+        },
+        "route_log": [
+          {
+            "intent": "experience",
+            "sources_used": [
+              "buffer",
+              "episodic"
+            ],
+            "entries_retrieved": 5
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "preference",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "experience",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 2
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 7
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          },
+          {
+            "intent": "factual",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "factual",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          },
+          {
+            "intent": "preference",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "experience",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 2
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 7
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "general",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 7
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          }
+        ]
+      },
+      "hit_rates": {
+        "buffer": 0.75,
+        "longterm": 0.0,
+        "episodic": 0.0,
+        "semantic": 0.75,
+        "overall": 0.75
+      }
+    },
+    {
+      "conversation_id": "conv_08_project",
+      "conversation_name": "Project Management - Multi-Context",
+      "description": "Tests tracking multiple facts and preferences",
+      "turn_metrics": [
+        {
+          "turn": 1,
+          "query": "My project deadline is March 15. We're using React for frontend.",
+          "expected_recall": null,
+          "memory_response": "Got it! Since your project deadline is March 15 and you're using React for the frontend, how can I assist you with it? Do you need help with specific React components, project structure, or anything else related to your project?",
+          "no_memory_response": "Great! Here are some steps and tips to help you manage your React project effectively with a deadline of March 15:\n\n### 1. **Define Project Scope**\n   - Clearly outline the features and functionalities you want to include in your project.\n   - Prioritize features based on importance and complexity.\n",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 0.0,
+          "token_efficiency": {
+            "memory_tokens": 170,
+            "no_memory_tokens": 669,
+            "token_difference": -499,
+            "efficiency_ratio": 3.9352941176470586,
+            "memory_prompt_tokens": 123,
+            "memory_completion_tokens": 47,
+            "no_memory_prompt_tokens": 32,
+            "no_memory_completion_tokens": 637
+          },
+          "memory_time": 2.235093116760254,
+          "no_memory_time": 5.988414525985718,
+          "route_info": {
+            "intent": "general",
+            "sources_used": [],
+            "entries_retrieved": 0
+          }
+        },
+        {
+          "turn": 2,
+          "query": "The team prefers Agile methodology with 2-week sprints.",
+          "expected_recall": null,
+          "memory_response": "That's great to hear! Agile with 2-week sprints can help your team stay flexible and deliver iterative improvements. Given that your deadline is March 15, you could plan your sprints to align with that timeline. Would you like help with sprint planning, defining user stories, or perhaps setting up a",
+          "no_memory_response": "Great choice! Agile methodology, especially with 2-week sprints, can help your team stay flexible and responsive to changes while delivering incremental improvements to your project. Here’s how you can implement Agile methodology for your React project with a deadline of March 15.\n\n### Agile Impleme",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 0.7,
+          "token_efficiency": {
+            "memory_tokens": 268,
+            "no_memory_tokens": 1409,
+            "token_difference": -1141,
+            "efficiency_ratio": 5.257462686567164,
+            "memory_prompt_tokens": 200,
+            "memory_completion_tokens": 68,
+            "no_memory_prompt_tokens": 689,
+            "no_memory_completion_tokens": 720
+          },
+          "memory_time": 3.127284526824951,
+          "no_memory_time": 8.704652547836304,
+          "route_info": {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 2
+          }
+        },
+        {
+          "turn": 3,
+          "query": "Last sprint, we had issues with the CI/CD pipeline.",
+          "expected_recall": null,
+          "memory_response": "It sounds like the CI/CD pipeline had some challenges during your last sprint. Issues in that area can really affect your deployment process and overall efficiency. Would you like to discuss specific problems you encountered? I can help with troubleshooting, optimizing your pipeline, or suggesting b",
+          "no_memory_response": "Addressing CI/CD pipeline issues is crucial for maintaining the efficiency and reliability of your development process. Here are some steps you can take to diagnose and resolve CI/CD pipeline problems, as well as some tips to improve your setup:\n\n### Steps to Diagnose and Resolve CI/CD Pipeline Issu",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 1.0,
+          "token_efficiency": {
+            "memory_tokens": 461,
+            "no_memory_tokens": 2168,
+            "token_difference": -1707,
+            "efficiency_ratio": 4.702819956616052,
+            "memory_prompt_tokens": 399,
+            "memory_completion_tokens": 62,
+            "no_memory_prompt_tokens": 1429,
+            "no_memory_completion_tokens": 739
+          },
+          "memory_time": 2.256683588027954,
+          "no_memory_time": 11.240406036376953,
+          "route_info": {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 7
+          }
+        },
+        {
+          "turn": 4,
+          "query": "What's our tech stack and methodology?",
+          "expected_recall": "React, Agile, 2-week sprints",
+          "memory_response": "Your tech stack includes React for the frontend, and your team prefers Agile methodology with 2-week sprints. If you need any more details or want to discuss specific aspects of your tech stack or Agile practices, feel free to ask!",
+          "no_memory_response": "Based on your previous messages, it appears your team is utilizing the Agile methodology along with a 2-week sprint cycle. However, you haven't specified the exact tech stack you are using for your project. \n\n### Typical Tech Stack for Agile Projects Involving React\n\nIf you're working on a project u",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 1.0,
+          "token_efficiency": {
+            "memory_tokens": 450,
+            "no_memory_tokens": 2138,
+            "token_difference": -1688,
+            "efficiency_ratio": 4.751111111111111,
+            "memory_prompt_tokens": 403,
+            "memory_completion_tokens": 47,
+            "no_memory_prompt_tokens": 1524,
+            "no_memory_completion_tokens": 614
+          },
+          "memory_time": 2.729965925216675,
+          "no_memory_time": 7.0663604736328125,
+          "route_info": {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          }
+        },
+        {
+          "turn": 5,
+          "query": "What should we watch out for this sprint based on past issues?",
+          "expected_recall": "CI/CD pipeline issues",
+          "memory_response": "Given the issues you faced with the CI/CD pipeline in your last sprint, here are some things to watch out for this time:\n\n1. **CI/CD Configuration**: Double-check your pipeline configuration to ensure all steps are correctly set up. Look for any misconfigurations that might have caused delays or fai",
+          "no_memory_response": "To ensure a smoother sprint and to address the issues you faced in the last sprint, here are several key areas to watch out for:\n\n### 1. **CI/CD Pipeline Stability**\n   - **Frequent Failures**: Monitor the CI/CD pipeline closely for any recurring failures. Review logs and error messages to identify ",
+          "relevance": 0.0,
+          "no_memory_relevance": 0.0,
+          "context_util": 0.7,
+          "token_efficiency": {
+            "memory_tokens": 636,
+            "no_memory_tokens": 2094,
+            "token_difference": -1458,
+            "efficiency_ratio": 3.292452830188679,
+            "memory_prompt_tokens": 351,
+            "memory_completion_tokens": 285,
+            "no_memory_prompt_tokens": 1419,
+            "no_memory_completion_tokens": 675
+          },
+          "memory_time": 5.435598850250244,
+          "no_memory_time": 9.5172598361969,
+          "route_info": {
+            "intent": "experience",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          }
+        }
+      ],
+      "aggregated": {
+        "avg_relevance": 0.8,
+        "avg_context_utilization": 0.6799999999999999,
+        "total_memory_tokens": 1985,
+        "total_no_memory_tokens": 8478,
+        "token_savings": 6493,
+        "turns_evaluated": 5
+      },
+      "memory_stats": {
+        "buffer": {
+          "type": "conversation_buffer",
+          "current_size": 10,
+          "max_size": 20,
+          "hit_count": 4,
+          "miss_count": 1,
+          "hit_rate": 0.8
+        },
+        "longterm": {
+          "type": "redis_longterm",
+          "using_fallback": true,
+          "entry_count": 4,
+          "hit_count": 0,
+          "miss_count": 1,
+          "hit_rate": 0.0
+        },
+        "episodic": {
+          "type": "episodic",
+          "episode_count": 1,
+          "log_file": "./data/episodic_logs\\conv_08_project.json",
+          "hit_count": 0,
+          "miss_count": 1,
+          "hit_rate": 0.0
+        },
+        "semantic": {
+          "type": "semantic_chroma",
+          "entry_count": 10,
+          "total_collection_size": 70,
+          "hit_count": 2,
+          "miss_count": 1,
+          "hit_rate": 0.6666666666666666
+        },
+        "route_log": [
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          },
+          {
+            "intent": "factual",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "factual",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          },
+          {
+            "intent": "preference",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "experience",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 2
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 7
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "general",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 7
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "general",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 2
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 7
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "experience",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          }
+        ]
+      },
+      "hit_rates": {
+        "buffer": 0.8,
+        "longterm": 0.0,
+        "episodic": 0.0,
+        "semantic": 0.6666666666666666,
+        "overall": 0.6
+      }
+    },
+    {
+      "conversation_id": "conv_09_health",
+      "conversation_name": "Health Tracking - Personal Context",
+      "description": "Tests personal information tracking",
+      "turn_metrics": [
+        {
+          "turn": 1,
+          "query": "I'm allergic to peanuts and I prefer low-carb meals.",
+          "expected_recall": null,
+          "memory_response": "Got it! Since you’re allergic to peanuts and prefer low-carb meals, I can suggest some delicious recipes or meal ideas. Would you like to try a specific cuisine or type of dish? For example, I could recommend a low-carb stir-fry or a salad that fits your preferences.",
+          "no_memory_response": "Here are some delicious low-carb meal ideas that are peanut-free:\n\n### Breakfast\n1. **Scrambled Eggs with Spinach and Feta**\n   - Scramble eggs with fresh spinach and crumbled feta cheese. Serve with avocado slices.\n\n2. **Chia Seed Pudding**\n   - Mix chia seeds with unsweetened almond milk and a das",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 0.0,
+          "token_efficiency": {
+            "memory_tokens": 178,
+            "no_memory_tokens": 540,
+            "token_difference": -362,
+            "efficiency_ratio": 3.033707865168539,
+            "memory_prompt_tokens": 120,
+            "memory_completion_tokens": 58,
+            "no_memory_prompt_tokens": 29,
+            "no_memory_completion_tokens": 511
+          },
+          "memory_time": 2.037543296813965,
+          "no_memory_time": 10.21854853630066,
+          "route_info": {
+            "intent": "preference",
+            "sources_used": [],
+            "entries_retrieved": 0
+          }
+        },
+        {
+          "turn": 2,
+          "query": "I exercise 3 times a week, mostly running.",
+          "expected_recall": null,
+          "memory_response": "That's great to hear! Running is an excellent way to stay fit. Since you exercise regularly and prefer low-carb meals, I can suggest some nutritious post-run snacks or meals that align with your dietary preferences. Would you like some ideas for those?",
+          "no_memory_response": "That's great to hear! Running is an excellent form of cardiovascular exercise. Since you're active and prefer low-carb meals, it's important to fuel your body properly for energy, especially on workout days. Here are some tailored meal and snack ideas that support your running routine while keeping ",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 1.0,
+          "token_efficiency": {
+            "memory_tokens": 335,
+            "no_memory_tokens": 1116,
+            "token_difference": -781,
+            "efficiency_ratio": 3.3313432835820898,
+            "memory_prompt_tokens": 286,
+            "memory_completion_tokens": 49,
+            "no_memory_prompt_tokens": 559,
+            "no_memory_completion_tokens": 557
+          },
+          "memory_time": 2.427945613861084,
+          "no_memory_time": 6.615678071975708,
+          "route_info": {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 4
+          }
+        },
+        {
+          "turn": 3,
+          "query": "Previously I tried a keto diet but it was too restrictive.",
+          "expected_recall": null,
+          "memory_response": "I understand! A keto diet can indeed be quite restrictive for many people. Since you prefer low-carb meals, we can explore options that are more flexible and balanced, allowing for a variety of foods while still keeping the carb intake lower. How about we focus on some satisfying low-carb meals that",
+          "no_memory_response": "It's understandable that a strict keto diet can feel too restrictive for many people. If you're looking for a low-carb lifestyle that offers more flexibility while still supporting your active lifestyle and avoiding peanuts, here are some suggestions:\n\n### Flexible Low-Carb Diet Tips\n\n1. **Focus on ",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 0.7,
+          "token_efficiency": {
+            "memory_tokens": 351,
+            "no_memory_tokens": 1842,
+            "token_difference": -1491,
+            "efficiency_ratio": 5.247863247863248,
+            "memory_prompt_tokens": 278,
+            "memory_completion_tokens": 73,
+            "no_memory_prompt_tokens": 1136,
+            "no_memory_completion_tokens": 706
+          },
+          "memory_time": 1.9574387073516846,
+          "no_memory_time": 8.031830310821533,
+          "route_info": {
+            "intent": "experience",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 4
+          }
+        },
+        {
+          "turn": 4,
+          "query": "Can you suggest a meal plan considering my dietary needs?",
+          "expected_recall": "peanut allergy, low-carb",
+          "memory_response": "Absolutely! Here’s a sample low-carb meal plan for a day that accommodates your peanut allergy and supports your active lifestyle:\n\n### Breakfast:\n- **Veggie Omelette**: Made with eggs, spinach, bell peppers, and cheese. Serve with a side of sliced avocado for healthy fats.\n\n### Snack:\n- **Greek Yog",
+          "no_memory_response": "Certainly! Here's a flexible low-carb meal plan tailored to your dietary preferences, focusing on whole foods, healthy fats, and lean proteins while avoiding peanuts. This plan includes meals for a week, with breakfast, lunch, dinner, and snacks.\n\n### Low-Carb Meal Plan (1 Week)\n\n#### Day 1\n- **Brea",
+          "relevance": 1.0,
+          "no_memory_relevance": 0.5,
+          "context_util": 1.0,
+          "token_efficiency": {
+            "memory_tokens": 771,
+            "no_memory_tokens": 2069,
+            "token_difference": -1298,
+            "efficiency_ratio": 2.683527885862516,
+            "memory_prompt_tokens": 489,
+            "memory_completion_tokens": 282,
+            "no_memory_prompt_tokens": 1331,
+            "no_memory_completion_tokens": 738
+          },
+          "memory_time": 4.722731351852417,
+          "no_memory_time": 7.480435132980347,
+          "route_info": {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          }
+        },
+        {
+          "turn": 5,
+          "query": "What diet should I avoid based on my past experience?",
+          "expected_recall": "keto, too restrictive",
+          "memory_response": "Based on your past experience with the keto diet being too restrictive for you, it might be best to avoid highly restrictive diets that limit your food choices significantly. Instead, focusing on a more flexible low-carb approach, as we discussed, would likely suit you better. This way, you can enjo",
+          "no_memory_response": "Based on your past experience with the keto diet, it seems that you found it too restrictive. Here are some types of diets and dietary practices you might want to avoid, along with reasons why they may not be suitable for you:\n\n### Diets to Avoid\n\n1. **Strict Keto Diet**:\n   - **Reason**: Since you ",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 1.0,
+          "token_efficiency": {
+            "memory_tokens": 750,
+            "no_memory_tokens": 2043,
+            "token_difference": -1293,
+            "efficiency_ratio": 2.724,
+            "memory_prompt_tokens": 657,
+            "memory_completion_tokens": 93,
+            "no_memory_prompt_tokens": 1512,
+            "no_memory_completion_tokens": 531
+          },
+          "memory_time": 2.9866271018981934,
+          "no_memory_time": 5.054812908172607,
+          "route_info": {
+            "intent": "experience",
+            "sources_used": [
+              "buffer",
+              "episodic"
+            ],
+            "entries_retrieved": 6
+          }
+        }
+      ],
+      "aggregated": {
+        "avg_relevance": 1.0,
+        "avg_context_utilization": 0.74,
+        "total_memory_tokens": 2385,
+        "total_no_memory_tokens": 7610,
+        "token_savings": 5225,
+        "turns_evaluated": 5
+      },
+      "memory_stats": {
+        "buffer": {
+          "type": "conversation_buffer",
+          "current_size": 10,
+          "max_size": 20,
+          "hit_count": 4,
+          "miss_count": 1,
+          "hit_rate": 0.8
+        },
+        "longterm": {
+          "type": "redis_longterm",
+          "using_fallback": true,
+          "entry_count": 6,
+          "hit_count": 0,
+          "miss_count": 1,
+          "hit_rate": 0.0
+        },
+        "episodic": {
+          "type": "episodic",
+          "episode_count": 2,
+          "log_file": "./data/episodic_logs\\conv_09_health.json",
+          "hit_count": 1,
+          "miss_count": 1,
+          "hit_rate": 0.5
+        },
+        "semantic": {
+          "type": "semantic_chroma",
+          "entry_count": 10,
+          "total_collection_size": 80,
+          "hit_count": 2,
+          "miss_count": 0,
+          "hit_rate": 1.0
+        },
+        "route_log": [
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          },
+          {
+            "intent": "preference",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "experience",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 2
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 7
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "general",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 7
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "general",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 2
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 7
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "experience",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          },
+          {
+            "intent": "preference",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "experience",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "experience",
+            "sources_used": [
+              "buffer",
+              "episodic"
+            ],
+            "entries_retrieved": 6
+          }
+        ]
+      },
+      "hit_rates": {
+        "buffer": 0.8,
+        "longterm": 0.0,
+        "episodic": 0.5,
+        "semantic": 1.0,
+        "overall": 0.7
+      }
+    },
+    {
+      "conversation_id": "conv_10_stress",
+      "conversation_name": "Long Context Stress Test",
+      "description": "Tests context window management with many turns",
+      "turn_metrics": [
+        {
+          "turn": 1,
+          "query": "I'm building a microservices architecture with Docker.",
+          "expected_recall": null,
+          "memory_response": "That sounds like an exciting project! Microservices architecture can offer great scalability and maintainability. Do you have specific services in mind that you're working on, or are you looking for general advice on Docker and microservices? If you've encountered any challenges or have specific que",
+          "no_memory_response": "That sounds like a great project! Microservices architecture combined with Docker can provide flexibility, scalability, and ease of deployment. Here are some key considerations and steps to help you build your microservices architecture effectively:\n\n### 1. Define Your Microservices\n- **Identify Ser",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 0.0,
+          "token_efficiency": {
+            "memory_tokens": 176,
+            "no_memory_tokens": 872,
+            "token_difference": -696,
+            "efficiency_ratio": 4.954545454545454,
+            "memory_prompt_tokens": 118,
+            "memory_completion_tokens": 58,
+            "no_memory_prompt_tokens": 27,
+            "no_memory_completion_tokens": 845
+          },
+          "memory_time": 3.119614601135254,
+          "no_memory_time": 9.810879468917847,
+          "route_info": {
+            "intent": "general",
+            "sources_used": [],
+            "entries_retrieved": 0
+          }
+        },
+        {
+          "turn": 2,
+          "query": "Service A handles user authentication using JWT.",
+          "expected_recall": null,
+          "memory_response": "Great choice! Using JWT (JSON Web Tokens) for user authentication in a microservices architecture is a solid approach. It allows for stateless authentication, which is ideal for microservices since each service can validate the token without needing to contact a central authentication server.\n\nAre y",
+          "no_memory_response": "Great! Implementing user authentication with JWT (JSON Web Tokens) in a microservices architecture is a common and effective approach. Here’s a detailed guide on how you can implement this in Service A, along with some considerations for integrating it with your other microservices.\n\n### Steps to Im",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 1.0,
+          "token_efficiency": {
+            "memory_tokens": 375,
+            "no_memory_tokens": 2072,
+            "token_difference": -1697,
+            "efficiency_ratio": 5.525333333333333,
+            "memory_prompt_tokens": 279,
+            "memory_completion_tokens": 96,
+            "no_memory_prompt_tokens": 888,
+            "no_memory_completion_tokens": 1184
+          },
+          "memory_time": 2.8499040603637695,
+          "no_memory_time": 15.796066522598267,
+          "route_info": {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 4
+          }
+        },
+        {
+          "turn": 3,
+          "query": "Service B manages product catalog with PostgreSQL.",
+          "expected_recall": null,
+          "memory_response": "That sounds like a solid setup! Using PostgreSQL for your product catalog in a microservices architecture is a great choice due to its robustness and powerful querying capabilities. \n\nAre you planning to implement any specific features in Service B, like advanced search functionality, product catego",
+          "no_memory_response": "Implementing a product catalog service (Service B) with PostgreSQL in a microservices architecture involves several steps. Below is a comprehensive guide to help you design and implement this service effectively.\n\n### Steps to Implement Service B (Product Catalog)\n\n#### 1. **Set Up Your Project**\n- ",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 1.0,
+          "token_efficiency": {
+            "memory_tokens": 491,
+            "no_memory_tokens": 3675,
+            "token_difference": -3184,
+            "efficiency_ratio": 7.484725050916497,
+            "memory_prompt_tokens": 407,
+            "memory_completion_tokens": 84,
+            "no_memory_prompt_tokens": 2089,
+            "no_memory_completion_tokens": 1586
+          },
+          "memory_time": 2.4964587688446045,
+          "no_memory_time": 21.325940132141113,
+          "route_info": {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 7
+          }
+        },
+        {
+          "turn": 4,
+          "query": "Service C handles order processing with RabbitMQ.",
+          "expected_recall": null,
+          "memory_response": "Service C sounds like a crucial component of your microservices architecture! Using RabbitMQ for order processing is an excellent choice, as it allows for asynchronous communication between services, which can improve the scalability and reliability of your system.\n\nAre you planning to implement fea",
+          "no_memory_response": "Implementing Service C for order processing using RabbitMQ is a great way to decouple your services and handle asynchronous processing efficiently. Below is a comprehensive guide on how to set up Service C to manage order processing using RabbitMQ.\n\n### Steps to Implement Service C (Order Processing",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 1.0,
+          "token_efficiency": {
+            "memory_tokens": 613,
+            "no_memory_tokens": 4436,
+            "token_difference": -3823,
+            "efficiency_ratio": 7.236541598694943,
+            "memory_prompt_tokens": 523,
+            "memory_completion_tokens": 90,
+            "no_memory_prompt_tokens": 2830,
+            "no_memory_completion_tokens": 1606
+          },
+          "memory_time": 3.1099839210510254,
+          "no_memory_time": 27.12587881088257,
+          "route_info": {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          }
+        },
+        {
+          "turn": 5,
+          "query": "I prefer gRPC over REST for inter-service communication.",
+          "expected_recall": null,
+          "memory_response": "That's a great choice! gRPC offers several advantages over REST, especially in a microservices architecture, such as efficient binary serialization with Protocol Buffers, support for streaming, and built-in authentication mechanisms. \n\nSince you prefer gRPC, are you planning to implement features li",
+          "no_memory_response": "Using gRPC for inter-service communication is an excellent choice, especially for microservices, given its efficiency and support for various programming languages. Below, I'll guide you through implementing Service C (Order Processing) using gRPC and RabbitMQ for message handling.\n\n### Steps to Imp",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 0.7,
+          "token_efficiency": {
+            "memory_tokens": 528,
+            "no_memory_tokens": 4768,
+            "token_difference": -4240,
+            "efficiency_ratio": 9.030303030303031,
+            "memory_prompt_tokens": 441,
+            "memory_completion_tokens": 87,
+            "no_memory_prompt_tokens": 3255,
+            "no_memory_completion_tokens": 1513
+          },
+          "memory_time": 3.154029369354248,
+          "no_memory_time": 16.586859941482544,
+          "route_info": {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          }
+        },
+        {
+          "turn": 6,
+          "query": "Last time we used REST, latency was a major issue.",
+          "expected_recall": null,
+          "memory_response": "It's understandable that you encountered latency issues with REST; that can often happen, especially if you're working with multiple services in a microservices architecture. Switching to gRPC should help mitigate those problems, given its more efficient serialization and support for persistent conn",
+          "no_memory_response": "Using gRPC can indeed help reduce latency in inter-service communication compared to REST, especially for microservices architectures where multiple calls may need to be made between services. Here are several reasons why gRPC can help mitigate latency issues and some strategies to further improve p",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 0.7,
+          "token_efficiency": {
+            "memory_tokens": 527,
+            "no_memory_tokens": 3885,
+            "token_difference": -3358,
+            "efficiency_ratio": 7.3719165085389,
+            "memory_prompt_tokens": 435,
+            "memory_completion_tokens": 92,
+            "no_memory_prompt_tokens": 3185,
+            "no_memory_completion_tokens": 700
+          },
+          "memory_time": 2.4364640712738037,
+          "no_memory_time": 13.102033376693726,
+          "route_info": {
+            "intent": "experience",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          }
+        },
+        {
+          "turn": 7,
+          "query": "Can you describe the full architecture we've discussed?",
+          "expected_recall": "microservices, Docker, JWT, PostgreSQL, RabbitMQ",
+          "memory_response": "Certainly! Based on our previous conversations, here's a summary of your microservices architecture:\n\n1. **Microservices Architecture**: You are building a microservices architecture, which allows for better scalability and maintainability by breaking down your application into smaller, manageable s",
+          "no_memory_response": "Certainly! Below is a description of the full architecture we've discussed, incorporating gRPC for inter-service communication, RabbitMQ for message handling, and the various components necessary for a microservices-based application.\n\n### Full Architecture Overview\n\n#### 1. **Microservices Design**",
+          "relevance": 0.6,
+          "no_memory_relevance": 0.6,
+          "context_util": 1.0,
+          "token_efficiency": {
+            "memory_tokens": 956,
+            "no_memory_tokens": 3284,
+            "token_difference": -2328,
+            "efficiency_ratio": 3.435146443514644,
+            "memory_prompt_tokens": 717,
+            "memory_completion_tokens": 239,
+            "no_memory_prompt_tokens": 2279,
+            "no_memory_completion_tokens": 1005
+          },
+          "memory_time": 3.9154860973358154,
+          "no_memory_time": 14.595365285873413,
+          "route_info": {
+            "intent": "factual",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 10
+          }
+        },
+        {
+          "turn": 8,
+          "query": "Why did I choose gRPC and what was the alternative's problem?",
+          "expected_recall": "gRPC, REST, latency",
+          "memory_response": "You chose gRPC primarily because it addresses the latency issues you experienced with REST in your previous implementation. gRPC offers several advantages, including efficient binary serialization with Protocol Buffers, support for streaming, and more efficient connection management, which can signi",
+          "no_memory_response": "Choosing gRPC over REST (Representational State Transfer) for your microservices architecture likely stems from several key advantages that gRPC offers, particularly in scenarios where performance, efficiency, and scalability are critical. Here’s a breakdown of why gRPC might have been chosen and th",
+          "relevance": 1.0,
+          "no_memory_relevance": 1.0,
+          "context_util": 0.7,
+          "token_efficiency": {
+            "memory_tokens": 732,
+            "no_memory_tokens": 2541,
+            "token_difference": -1809,
+            "efficiency_ratio": 3.471311475409836,
+            "memory_prompt_tokens": 595,
+            "memory_completion_tokens": 137,
+            "no_memory_prompt_tokens": 1774,
+            "no_memory_completion_tokens": 767
+          },
+          "memory_time": 2.9929962158203125,
+          "no_memory_time": 11.235119342803955,
+          "route_info": {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          }
+        }
+      ],
+      "aggregated": {
+        "avg_relevance": 0.95,
+        "avg_context_utilization": 0.7625,
+        "total_memory_tokens": 4398,
+        "total_no_memory_tokens": 25533,
+        "token_savings": 21135,
+        "turns_evaluated": 8
+      },
+      "memory_stats": {
+        "buffer": {
+          "type": "conversation_buffer",
+          "current_size": 16,
+          "max_size": 20,
+          "hit_count": 7,
+          "miss_count": 1,
+          "hit_rate": 0.875
+        },
+        "longterm": {
+          "type": "redis_longterm",
+          "using_fallback": true,
+          "entry_count": 10,
+          "hit_count": 0,
+          "miss_count": 2,
+          "hit_rate": 0.0
+        },
+        "episodic": {
+          "type": "episodic",
+          "episode_count": 2,
+          "log_file": "./data/episodic_logs\\conv_10_stress.json",
+          "hit_count": 0,
+          "miss_count": 1,
+          "hit_rate": 0.0
+        },
+        "semantic": {
+          "type": "semantic_chroma",
+          "entry_count": 16,
+          "total_collection_size": 96,
+          "hit_count": 4,
+          "miss_count": 1,
+          "hit_rate": 0.8
+        },
+        "route_log": [
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 7
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "general",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 2
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 7
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "experience",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          },
+          {
+            "intent": "preference",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "experience",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "experience",
+            "sources_used": [
+              "buffer",
+              "episodic"
+            ],
+            "entries_retrieved": 6
+          },
+          {
+            "intent": "general",
+            "sources_used": [],
+            "entries_retrieved": 0
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 4
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 7
+          },
+          {
+            "intent": "general",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 8
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          },
+          {
+            "intent": "experience",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          },
+          {
+            "intent": "factual",
+            "sources_used": [
+              "buffer",
+              "semantic"
+            ],
+            "entries_retrieved": 10
+          },
+          {
+            "intent": "preference",
+            "sources_used": [
+              "buffer"
+            ],
+            "entries_retrieved": 5
+          }
+        ]
+      },
+      "hit_rates": {
+        "buffer": 0.875,
+        "longterm": 0.0,
+        "episodic": 0.0,
+        "semantic": 0.8,
+        "overall": 0.6875
+      }
+    }
+  ]
+}

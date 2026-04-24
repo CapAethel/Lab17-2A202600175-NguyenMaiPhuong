@@ -1,0 +1,24 @@
+[
+  {
+    "timestamp": "2026-04-24T12:21:07.904289",
+    "content": "Situation: User asked: Last time we used REST, latency was a major issue.\nAction: Agent responded about: experience topic\nOutcome: Response: It's understandable that you encountered latency issues with REST; that can often happen, especially if you're working with multiple services in a microservices architecture. Switching to gRPC should ",
+    "role": "system",
+    "situation": "User asked: Last time we used REST, latency was a major issue.",
+    "action": "Agent responded about: experience topic",
+    "outcome": "Response: It's understandable that you encountered latency issues with REST; that can often happen, especially if you're working with multiple services in a microservices architecture. Switching to gRPC should ",
+    "tags": [
+      "experience"
+    ]
+  },
+  {
+    "timestamp": "2026-04-24T12:21:24.922550",
+    "content": "Situation: User asked: Can you describe the full architecture we've discussed?\nAction: Agent responded about: factual topic\nOutcome: Response: Certainly! Based on our previous conversations, here's a summary of your microservices architecture:\n\n1. **Microservices Architecture**: You are building a microservices architecture, which allows for",
+    "role": "system",
+    "situation": "User asked: Can you describe the full architecture we've discussed?",
+    "action": "Agent responded about: factual topic",
+    "outcome": "Response: Certainly! Based on our previous conversations, here's a summary of your microservices architecture:\n\n1. **Microservices Architecture**: You are building a microservices architecture, which allows for",
+    "tags": [
+      "factual"
+    ]
+  }
+]
